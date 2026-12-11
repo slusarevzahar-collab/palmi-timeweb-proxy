@@ -1,10 +1,11 @@
 {
   "version": 25,
-  "revision": "RU-2026-10-21-feedback",
+  "revision": "RU-2026-12-11-winter",
   "format": "PALMI001 AES-256-GCM",
-  "sha256": "5f56329896b47dd952682b4361c9e795df58231550d7bdcc37a2d642e3953383",
-  "bytes": 85782838,
+  "sha256": "e01ac7af0505efb5fea82ad4c39b86faced560723bc9ae108bb3df7c7e11add7",
+  "bytes": 90621849,
   "originalSourceCommit": "767b1f0d4a6199d0f074f8270dbb6414cec61523",
-  "ruSourceCommit": "6d8d4c61fd4bf29d81d8d465c8eb2d95d187f82d",
-  "includes": "compiled game, static assets, SQLite adapter, schema, owner-only verified generation restore; NO database, uploaded originals, credentials or PIN"
+  "ruBaseCommit": "6d8d4c61fd4bf29d81d8d465c8eb2d95d187f82d",
+  "source": "verified local working tree",
+  "includes": "game code and assets, SQLite runtime, schema and maintenance screen; excludes live data, backups, credentials and keys"
 }
