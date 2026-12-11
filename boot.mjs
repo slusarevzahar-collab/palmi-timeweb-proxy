@@ -28,6 +28,7 @@ else{
     process.env.DATA_DIR=resolve('data');mkdirSync(process.env.DATA_DIR,{recursive:true,mode:0o700});
     // Never pass the decryption key on to the web application or its children.
     const env={...process.env};delete env.PALMI_PACKAGE_KEY;
+    if(manifest.initializeFresh===true)env.PALMI_RESTORE_REQUIRED??='false';
     if(process.env.PALMI_BIND_PORT)env.PORT=process.env.PALMI_BIND_PORT;
     const child=spawn(process.execPath,[resolve(destination,'server.mjs')],{stdio:'inherit',env});
     // Diagnostic only: readiness is still verified independently by Timeweb.
