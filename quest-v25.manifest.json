@@ -1,12 +1,12 @@
 {
   "version": 25,
-  "revision": "RU-2026-12-11-winter-fresh",
+  "revision": "RU-2026-12-12-recovery-and-host-login",
   "format": "PALMI001 AES-256-GCM",
-  "sha256": "9b053b01a6f494e5ca358c2d8ed53c49a3cd9df1459d694292b3f4bc458481c2",
-  "bytes": 99092791,
+  "sha256": "f08fc5c78e8be50fa7682ec511801fc559efc2fa4f812eb019151bc05e004ee0",
+  "bytes": 99094580,
   "originalSourceCommit": "767b1f0d4a6199d0f074f8270dbb6414cec61523",
   "ruBaseCommit": "6d8d4c61fd4bf29d81d8d465c8eb2d95d187f82d",
   "source": "verified local working tree",
   "includes": "game code, static assets, configured route images, SQLite runtime and schema; excludes game history, database, backups, user profiles, credentials and keys",
-  "initializeFresh": true
+  "initializeFresh": false
 }
